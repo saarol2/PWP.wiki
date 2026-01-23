@@ -89,7 +89,19 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+There are four major entities in our API: User, Reservation, Timeslot, and Resource.
+
+
+Resource is a facility, which can be reserved. Resource type indicates which type of resource it is (swimming pool, sauna, gym area, etc.). It also has a name and description which are beneficial for the user that wants to reserve it. In the API, the resource is identified by a Resource ID.
+
+A Timeslot represents a specific period, when a resource can be reserved. A timeslot must always relate to a resource. A single resource can have multiple timeslots, though single timeslot can not relate to multiple resources. Timeslot ID attribute is used to identify timeslots. It also has start time and end time attributes to determine the timeframe. If timeslot object doesn't relate to any reservation object, it means that it is not reserved.
+
+When a timeslot is reserved, a Reservation object is created. Timeslot can have 0 or 1 reservations, but Reservation MUST relate to a timeslot in order to exist. Reservation has a Reservation ID for identifying, a timestamp to indicate when the reservation was made, and status to indicate the state of the reservation. Reservation also must belong to the user that created it.
+
+Registered users can book multiple reservations, while single reservation can belong to only one user. Users are identified by User ID attribute. User also has name, email and user type attributes. User type is used to determine the type of the user (customer/admin). Later in the implementation, it is easy to restrict access for specific functionalities by user type. For example, a customer should not be able to post new resources and timeslots or delete them.
+
+<img width="1328" height="648" alt="ER-diagram" src="https://github.com/user-attachments/assets/6764300e-27d6-49ce-b993-69f7f81801fc" />
+
 
 ---
 
@@ -147,7 +159,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Main concepts & relations text and ER diagram|Oliver Saari|3 h| 
 |||| 
 |||| 
 |||| 
