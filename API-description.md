@@ -145,6 +145,42 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+Link to the APIs documentation webpage: [[Easy!Appointment](https://easyappointments.org/documentation/rest-api/)]
+
+Easy!Appointment is an OpenSource scheluder for online booking. It's a simple API for handling appointments that has a lot of similarity to our project work. Easy!Appointment API follows REST, including CRUD requests but also providing usage of hypermedia.
+
+What comes to REST principles, the client and server are shown independent, communicating through requests. It's statelessness as states can be change with hypermedia, not kept in record. It cacheable as server response can be cached (appointment verified). Layered as there can be security verification in middle of a client and a server.
+
+As what comes to being a REST API, the API is handling all information through HTTP requests GET, POST, PUT and DELETE, where GET accepts extra parameters. Format for data transaction is JSON and giving status codes [source: documentation].
+
+<img width="1142" height="157" alt="Nimetön" src="https://github.com/user-attachments/assets/bac87ddc-0131-48fb-85fb-58e5655d0f06" />
+
+Picture source: screenshot from APIs github https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-api.md
+
+The API provides use of hypermedia in terms where client can choose time table via hyperlinks, following HATEOAS, connectedness [Source: demo].
+
+<img width="865" height="787" alt="Nimetön3" src="https://github.com/user-attachments/assets/19593c48-1f0e-4040-b43d-99e585f258b8" />
+
+Pictrure: Hypermedia usage on Demo of Easy!Appointments. 
+Screenshot source: https://demo.easyappointments.org/
+
+In examples provided can be seen the URI design and following the stateless interaction, where request is passing the information:
+
+**GET /api/v1/appointments[/:id]** Get all the appointments or a specific one by providing the ID in the URI [Source: documentation].
+
+
+Client using API:
+
+
+Sources: 
+
+Documentation: (https://easyappointments.org/documentation/rest-api/)
+
+Demo: (https://demo.easyappointments.org/index.php)
+
+Github: (https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-api.md)
+
+
 ---
 
 # Use of AI
