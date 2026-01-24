@@ -1,9 +1,9 @@
 |**Programmable Web Project** <br/>   *Spring 2026*||
 |:--------------------------------------: |:----                      
 |**Project title** |     |                       
-|Author 1 name|          |                 
+|Author 1 name|Oliver Saari          |                 
 |Author 2 name|Janne Tuikka          |                
-|Author 3 name|          |                   
+|Author 3 name|Minna Väänänen          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
 |API repo|               |
