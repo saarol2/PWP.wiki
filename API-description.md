@@ -171,6 +171,9 @@ In examples provided can be seen the URI design and following the stateless inte
 
 Client using API:
 
+<img width="1111" height="240" alt="headers" src="https://github.com/user-attachments/assets/f23fb8b6-060e-411e-9728-487b3e2abca0" />
+Picture: Fetching headers from APIs Demo page via curl.
+
 
 Sources: 
 
@@ -184,6 +187,7 @@ Github: (https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-
 ---
 
 # Use of AI
+Minna Väänänen, did not use AI in any point.
 
 ---
 
@@ -196,7 +200,7 @@ Github: (https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Main concepts & relations text and ER diagram|Oliver Saari|3 h| 
-|||| 
+|Related work chapter|Minna Väänänen|4h| 
 |||| 
 |||| 
 |||| 
