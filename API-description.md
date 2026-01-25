@@ -147,32 +147,43 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 Link to the APIs documentation webpage: [[Easy!Appointment](https://easyappointments.org/documentation/rest-api/)]
 
-Easy!Appointment is an OpenSource scheluder for online booking. It's a simple API for handling appointments that has a lot of similarity to our project work. Easy!Appointment API follows REST, including CRUD requests but also providing usage of hypermedia.
+Easy!Appointment is an OpenSource scheluder for online booking. It's an simple API for handling appointments and has a lot of similarity to our project work. Easy!Appointment API follows REST, including CRUD requests, also providing usage of hypermedia.
 
-What comes to REST principles, the client and server are shown independent, communicating through requests. It's statelessness as states can be change with hypermedia, not kept in record. It cacheable as server response can be cached (appointment verified). Layered as there can be security verification in middle of a client and a server.
+What comes to REST principles, the client and the server are shown independent, communicating through requests. It's statelessness as states can be change with hypermedia. It presumably cacheable as server response can be cached (appointment verified) and layered as there can be f.e. security verification in middle of the client and the server.
 
-As what comes to being a REST API, the API is handling all information through HTTP requests GET, POST, PUT and DELETE, where GET accepts extra parameters. Format for data transaction is JSON and giving status codes [source: documentation].
+As what comes to being a REST API, the API is handling all information through HTTP requests GET, POST, PUT and DELETE, where GET accepts extra parameters. Format for data transaction is JSON and giving status codes.
 
-<img width="1142" height="157" alt="Nimetön" src="https://github.com/user-attachments/assets/bac87ddc-0131-48fb-85fb-58e5655d0f06" />
+![searchpic](https://github.com/user-attachments/assets/b4beb545-1811-4e19-8287-73e8569deaac)
 
-Picture source: screenshot from APIs github https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-api.md
+Picture: A screenshot from Easy!Appointment [github documentation page](https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-api.md)
 
-The API provides use of hypermedia in terms where client can choose time table via hyperlinks, following HATEOAS, connectedness [Source: demo].
 
-<img width="865" height="787" alt="Nimetön3" src="https://github.com/user-attachments/assets/19593c48-1f0e-4040-b43d-99e585f258b8" />
+The API provides use of hypermedia in terms where client can choose time table via hyperlinks, following HATEOAS, connectedness.
 
-Pictrure: Hypermedia usage on Demo of Easy!Appointments. 
-Screenshot source: https://demo.easyappointments.org/
+![hypermedia](https://github.com/user-attachments/assets/6c243d43-4c3c-43ba-9acc-0f45aefde814)
+
+Pictrure: A screenshot of Hypermedia usage on [Demo of Easy!Appointment](https://demo.easyappointments.org/)
+
 
 In examples provided can be seen the URI design and following the stateless interaction, where request is passing the information:
 
 **GET /api/v1/appointments[/:id]** Get all the appointments or a specific one by providing the ID in the URI [Source: documentation].
 
 
-Client using API:
 
-<img width="1111" height="240" alt="headers" src="https://github.com/user-attachments/assets/f23fb8b6-060e-411e-9728-487b3e2abca0" />
-Picture: Fetching headers from APIs Demo page via curl.
+
+**A client using API:**
+
+The API provides demo of the API. Here is an example of client using the Api demonstration from browsers address bar point of view and getting headers via curl to show basic information. 
+
+![barit](https://github.com/user-attachments/assets/3168c54d-2128-4c28-a024-90a04c4dbc54)
+
+Picture: Screenshots of browsers URIs on different part of content in [Demo of Easy!Appointment](https://demo.easyappointments.org/index.php)
+
+
+![curl](https://github.com/user-attachments/assets/61c6180c-237d-4e2e-bac9-47a926e4fe62)
+
+Picture: Screenshot when fetching headers from APIs Demo page via curl.
 
 
 Sources: 
