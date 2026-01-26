@@ -147,7 +147,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
 
 Link to the APIs documentation webpage: [[Easy!Appointment](https://easyappointments.org/documentation/rest-api/)]
 
