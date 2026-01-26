@@ -125,7 +125,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 One human-usable client is a web-based application for customers to make and edit reservations for a public swimming facility. The client uses the API to retrieve information about open timeslots of all facilities and retrieves the user-specific reservations for users to edit and see those. The client retrieves available timeslots, creates, updates and cancels reservations, and retrieves user-specific data from the API.
 
-
+One machine-to-machine service that could use the API is a notification system that notifies users about their upcoming reservations. This service retrieves reservation data about the upcoming reservations of users and sends a notification to them to remind them of their reservations. The service does not create or modify reservations and relies on the API as a source of information. 
 
 ## Related work
 <details>
