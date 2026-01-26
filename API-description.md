@@ -216,6 +216,6 @@ Minna Väänänen, did not use AI in any point.
 |:------: |:----------:|:----------------:|
 |Main concepts & relations text and ER diagram|Oliver Saari|3 h| 
 |Related work chapter|Minna Väänänen|4h| 
-|||| 
+|Overview & API consumers|Janne Tuikka|3h| 
 |||| 
 |||| 
