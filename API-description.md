@@ -203,6 +203,7 @@ Github: (https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-
 
 # Use of AI
 Minna Väänänen, did not use AI in any point.
+Janne Tuikka, checked grammar using AI (ChatGPT) after writing the report.
 
 ---
 
