@@ -165,7 +165,7 @@ The API provides use of hypermedia in terms where client can choose time table v
 
 ![hypermedia](https://github.com/user-attachments/assets/6c243d43-4c3c-43ba-9acc-0f45aefde814)
 
-Pictrure: A screenshot of Hypermedia usage on [Demo of Easy!Appointment](https://demo.easyappointments.org/)
+Picture: A screenshot of Hypermedia usage on [Demo of Easy!Appointment](https://demo.easyappointments.org/)
 
 
 In examples provided can be seen the URI design and following the stateless interaction, where request is passing the information:
