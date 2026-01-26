@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: In this project, we are planning to implement a reservation API for a public swimming facility. The reservation API offers different functionalities to make reservation process easy, convenient and avoid issues like double bookings. The open and booked slots are open for everyone to see, but reservations can be made only by registered users signed in with their credentials. Managing reservations for shared and limited facilities requires a centralized and reliable system. 
+In this project, we are planning to implement a reservation API for a public swimming facility. The reservation API offers different functionalities to make reservation process easy, convenient and avoid issues like double bookings. The open and booked slots are open for everyone to see, but reservations can be made only by registered users signed in with their credentials. Managing reservations for shared and limited facilities requires a centralized and reliable system. 
 
 This API could exist as a part of the public swimming facility’s website or application where they need a reservation system. It could have multiple reservable resources, such as pools, saunas, and gyms. The API controls the reservations for each facility, and users can choose from open slots to make a new reservation. It would allow users to change or remove bookings as well. This API would make the reservation system work optimally and smoothly.   
 
