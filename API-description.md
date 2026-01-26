@@ -93,7 +93,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-There are four major entities in our API: User, Reservation, Timeslot, and Resource.
+There are four major concepts/entities in our API: User, Reservation, Timeslot, and Resource.
 
 
 Resource is a facility, which can be reserved. Resource type indicates which type of resource it is (swimming pool, sauna, gym area, etc.). It also has a name and description which are beneficial for the user that wants to reserve it. In the API, the resource is identified by a Resource ID.
@@ -202,8 +202,8 @@ Github: (https://github.com/alextselegidis/easyappointments/blob/main/docs/rest-
 ---
 
 # Use of AI
-Minna Väänänen, did not use AI in any point.
-Janne Tuikka, checked grammar using AI (ChatGPT) after writing the report.
+Minna and Oliver did not use AI in any point.
+Janne, checked grammar using AI (ChatGPT) after writing the report.
 
 ---
 
