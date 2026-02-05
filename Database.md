@@ -120,6 +120,10 @@ Represents a reservation made by a user for a specific timeslot
 |created_at|DATETIME|Not Null|Time reservation as made|DEFAULT CURRENT_TIMESTAMP||
 
 
+Diagram made with DB Designer.
+
+<img width="1197" height="264" alt="image" src="https://github.com/user-attachments/assets/bb0eca71-c09c-42be-b61f-462cb98e83d2" />
+
 ---
 
 ## Database implementation
