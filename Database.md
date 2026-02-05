@@ -171,7 +171,7 @@ Diagram made with DB Designer.
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Database design and diagram|Oliver Saari|3 h| 
 |||| 
 |||| 
 |||| 
