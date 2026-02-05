@@ -77,16 +77,48 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+User
+Represents a registered user of the system.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|user_id|INT|auto-increment |Identifier of the user|Primary Key| PK|
+|name|VARCHAR(100)|Not Null|Full name of the user||| 
+|email|VARCHAR(255)|Not Null|Email address|Unique|| 
+|user_type|ENUM('customer', 'admin')|Not Null|Role in system|DEFAULT 'customer'||
+|created_at|TIMESTAMP|Not Null|Creation time|DEFAULT CURRENT_TIMESTAMP||
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+Resource
+Represents a facility that can be reserved.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|resource_id|INT|auto-increment|Identifier of resource|Primary Key|PK|
+|name|VARCHAR(100)|Not Null|Resource name|||
+|description|TEXT||Description of the resource|||
+|resource_type|ENUM('pool', 'sauna', 'gym')|Not Null|Type of facility|||
+
+Timeslot
+Represents a specific time period when a resource can be reserved
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|slot_id|INT|auto-increment|Identifier of a timeslot|Primary Key|PK|
+|resource_id|INT|Not Null|Related resource|Foreign key| FK -> Resource(resource_id)|
+|start_time|DATETIME|Not Null|Slot start (date & time)|||
+|end_time|DATETIME|Not Null|Slot end(date & time)|||
+
+Reservation
+Represents a reservation made by a user for a specific timeslot
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|reservation_id|INT|auto-increment|Identifier of a reservation|Primary Key|PK|
+|user_id|INT|Not Null|User who made the reservation|Foreign key| FK -> User(user_id)|
+|slot_id|INT|Not Null|Booked timeslot|Foreign key, Unique| FK -> Timeslot(slot_id)|
+|status|ENUM('pending', 'confirmed', 'cancelled', 'completed')||Status of the reservation|DEFAULT 'pending'||
+|created_at|DATETIME|Not Null|Time reservation as made|DEFAULT CURRENT_TIMESTAMP||
+
 
 ---
 
