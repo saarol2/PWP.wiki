@@ -76,7 +76,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
-The design of the database was approached based on the ER-diagram made in the previous chapter. This section provides the complete specification for each database table with their columns, including their data types, constraints, and additional information. The tables also showforeign key relationships to demonstrate connections between entities. The database structure is also visualized in a diagram using DB Designer.
+The design of the database was approached based on the ER-diagram made in the previous chapter. This section provides the complete specification for each database table with their columns, including their data types, constraints, and additional information. The tables also show foreign key relationships to demonstrate connections between entities. The database structure is also visualized in a diagram using DB Designer.
 
 User
 Represents a registered user of the system.
