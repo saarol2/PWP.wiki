@@ -173,7 +173,7 @@ Diagram made with DB Designer.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design and diagram|Oliver Saari|4 h| 
-|||| 
+|Database implementation|Janne Tuikka|1,5h| 
 |||| 
 |||| 
 |||| 
