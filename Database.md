@@ -165,8 +165,8 @@ Diagram made with DB Designer.
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-Minna did not use AI.
+:pencil: Minna did not use AI. 
+
 
 ---
 
