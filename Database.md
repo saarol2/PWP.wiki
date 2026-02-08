@@ -166,6 +166,7 @@ Diagram made with DB Designer.
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+Minna did not use AI.
 
 ---
 
@@ -174,6 +175,6 @@ Diagram made with DB Designer.
 |:------: |:----------:|:----------------:|
 |Database design and diagram|Oliver Saari|4 h| 
 |Database implementation|Janne Tuikka|1,5h| 
-|||| 
+|Update on README file|Minna Väänänen|3h| 
 |||| 
 |||| 
