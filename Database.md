@@ -87,7 +87,9 @@ Represents a registered user of the system.
 |name|VARCHAR(100)|Not Null|Full name of the user||| 
 |email|VARCHAR(255)|Not Null|Email address|Unique|| 
 |user_type|ENUM('customer', 'admin')|Not Null|Role in system|DEFAULT 'customer'||
-|created_at|TIMESTAMP|Not Null|Creation time|DEFAULT CURRENT_TIMESTAMP||
+|created_at|DATETIME|Not Null|Creation time|DEFAULT CURRENT_TIMESTAMP||
+|api_key|Varchar(64)|Not Null|API key for authentication|Unique||
+
 
 Resource
 Represents a facility that can be reserved.
