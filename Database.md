@@ -119,7 +119,6 @@ Represents a reservation made by a user for a specific timeslot
 |reservation_id|INT|auto-increment|Identifier of a reservation|Primary Key|PK|
 |user_id|INT|Not Null|User who made the reservation|Foreign key| FK -> User(user_id)|
 |slot_id|INT|Not Null|Booked timeslot|Foreign key, Unique| FK -> Timeslot(slot_id)|
-|status|ENUM('pending', 'confirmed', 'cancelled', 'completed')||Status of the reservation|DEFAULT 'pending'||
 |created_at|DATETIME|Not Null|Time reservation as made|DEFAULT CURRENT_TIMESTAMP||
 
 
