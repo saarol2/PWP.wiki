@@ -280,7 +280,7 @@ Janne: Used AI to help with errors while coding, ChatGPT
 |:------: |:----------:|:----------------:|
 |Wiki Report|Minna Väänänen|+4h| 
 |Tests, caching, minor adjustments|Janne Tuikka|+8h| 
-|||| 
+|Setting up the API, implementing endpoints|Oliver Saari|8 h| 
 |||| 
 
 
