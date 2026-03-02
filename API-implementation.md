@@ -160,7 +160,28 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+
+
+Addressability:  
+As said in the course book, "A URL identifies one and only one resource" [RESTful Web APIs, 2013 L.R. etc.].  
+The resources have been listed in part "List of implemented resources" as a table, APIs resources have personal URL. ULRs are formed in tree-like shape, so humanly it's easy to understand which kind of resource the address is pointing to.
+
+Uniform interface:  
+API follows Flask API Project Layout with multiple folders and files. 
+HTTP methods have been used RESTlike, addressess are written by nouns. F.e. in user resource GET returns user info as deserialized. PUT can be used to modificate the users information. DELETE can be used to delete wanted user by their ID, if request is made with admin rights. 
+POST is used to create a new user on UserCollection resource and it will return personal API key, key is encrypted.
+APIs methods have definitions with documentation strings and it uses response codes to inform if request was successed.
+
+Statelessness:  
+API uses API keys, where User is verified by reaquest headers, API does not have server side state, or server does not know the state of client. 
+
+Connectedness:  
+Where as resources does not include links to anothers, they form relationships through classes.
+
+
+
+
+
 
 ---
 
