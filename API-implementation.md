@@ -226,8 +226,8 @@ Write a short description of your JSON schemas, including key decision making fo
 </details>
 
 ---
+JSON schemas were used to represent resources for POST requests. The types are following resource types, pointing out starting and ending times for timeslot data, where format is date-time.
 
-:pencil2: *Write your text here*
 
 ---
 
@@ -261,7 +261,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Used authentication is API key, which is formed when generating a new User. Key is crypted with PEP 506 secret with 32 digits string as hexadesimal and is saved on Users database. 
+
 
 ---
 
@@ -270,13 +271,13 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+Minna: did not used AI.
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Wiki Report|Minna Väänänen|+4h| 
 |||| 
 |||| 
 |||| 
