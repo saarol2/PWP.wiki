@@ -244,7 +244,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+Server-side caching is implemented with Flask-Caching for the GET /resources and GET /resources/<id> endpoints. These are cached because this data changes rarely but may be requested often, so caching reduces database queries and improves performance. Other GET endpoints change more frequently. The cache is manually cleared when a resource is created, updated, or deleted to ensure that clients always receive fresh data.
 
 ---
 
@@ -271,14 +271,15 @@ Used authentication is API key, which is formed when generating a new User. Key 
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-Minna: did not used AI.
 ---
+Minna: did not used AI.
+Janne: Used AI to help with errors while coding, ChatGPT
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Wiki Report|Minna Väänänen|+4h| 
-|||| 
+|Tests, caching, minor adjustments|Janne Tuikka|+8h| 
 |||| 
 |||| 
 
