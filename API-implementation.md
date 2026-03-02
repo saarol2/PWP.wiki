@@ -273,6 +273,7 @@ Used authentication is API key, which is formed when generating a new User. Key 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 ---
 Minna: did not used AI.
+Oliver: did not used AI.
 Janne: Used AI to help with errors while coding, ChatGPT
 
 # Resources allocation
