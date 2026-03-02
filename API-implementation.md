@@ -245,7 +245,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-Server-side caching is implemented with Flask-Caching for the GET /resources and GET /resources/<id> endpoints. These are cached because this data changes rarely but may be requested often, so caching reduces database queries and improves performance. Other GET endpoints change more frequently. The cache is manually cleared when a resource is created, updated, or deleted to ensure that clients always receive fresh data.
+Server-side caching is implemented with Flask-Caching for the GET /resources and GET /resources/<id> endpoints. These are cached for 60 seconds because this data changes rarely but may be requested often, so caching reduces database queries and improves performance. Other GET endpoints change more frequently. The cache is manually cleared when a resource is created, updated, or deleted to ensure that clients always receive fresh data.
 
 ---
 
