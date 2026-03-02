@@ -54,10 +54,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name         | Resource url                         | Resource description          | Supported Methods    | Implemented     |
+|:----------------------:|:------------------------------------:|:-----------------------------:|:--------------------:|:---------------:|
+|UserItem                |/api/users/<int:user_id>              |Operates a User.               |GET, PUT, DELETE      |class User       |
+|UserCollection          |/api/users                            |Collection of Users.           |GET, POST             |                 |
+|TimeslotItem            |/api/timeslots/<int:slot_id>          |A timeslot.                    |GET, PUT, DELETE      |class Timeslot   |
+|AdminUserCollection     |/api/admin/users                      |Users with admin rights.       |POST, GET, POST       |                 |
+|TimeslotCollection      |/api/timeslots                        |Collections of timeslots.      |GET, POST             |                 |
+|ResourceItem            |/api/resources/<int:resource_id>      |Bookable resource.             |GET, PUT, DELETE      |class Resource   |
+|ResourceCollection      |/api/resources                        |Availabe resources for booking.|GET, POST             |                 |
+|ReservationItem         |/api/reservations/<int:reservation_id>|A reservation.                 |GET, DELETE           |class Reservation|
+|ReservationCollection   |/api/reservations                     |Collection of reservations     |GET, POST             |                 |
+
+
 
 ---
 
