@@ -56,15 +56,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name         | Resource url                           | Resource description          | Supported Methods    | Implemented     |
 |:----------------------:|:--------------------------------------:|:-----------------------------:|:--------------------:|:---------------:|
-|UserItem                |`/api/users/<int:user_id>`              |Operates a User.               |GET, PUT, DELETE      |class User       |
-|UserCollection          |`/api/users `                           |Collection of Users.           |GET, POST             |                 |
-|TimeslotItem            |`/api/timeslots/<int:slot_id>`          |A timeslot.                    |GET, PUT, DELETE      |class Timeslot   |
-|AdminUserCollection     |`/api/admin/users  `                    |Users with admin rights.       |POST, GET, POST       |                 |
-|TimeslotCollection      |`/api/timeslots   `                     |Collections of timeslots.      |GET, POST             |                 |
-|ResourceItem            |`/api/resources/<int:resource_id> `     |Bookable resource.             |GET, PUT, DELETE      |class Resource   |
-|ResourceCollection      |`/api/resources`                        |Availabe resources for booking.|GET, POST             |                 |
-|ReservationItem         |`/api/reservations/<int:reservation_id>`|A reservation.                 |GET, DELETE           |class Reservation|
-|ReservationCollection   |`/api/reservations`                     |Collection of reservations     |GET, POST             |                 |
+|UserItem                |`/api/users/<int:user_id>`              |Operates a User.               |GET, PUT, DELETE      |resources/user.py       |
+|UserCollection          |`/api/users `                           |Collection of Users.           |GET, POST             |resources/user.py|
+|AdminUserCollection     |`/api/admin/users  `                    |Users with admin rights.       |POST                  |resources/user.py |
+|TimeslotItem            |`/api/timeslots/<int:slot_id>`          |A timeslot.                    |GET, PUT, DELETE      |resources/timeslot.py   |
+|TimeslotCollection      |`/api/timeslots   `                     |Collections of timeslots.      |GET, POST             |resources/timeslot.py                 |
+|ResourceItem            |`/api/resources/<int:resource_id> `     |Bookable resource.             |GET, PUT, DELETE      |resources/resources.py   |
+|ResourceCollection      |`/api/resources`                        |Availabe resources for booking.|GET, POST             |resources/resources.py                 |
+|ReservationItem         |`/api/reservations/<int:reservation_id>`|A reservation.                 |GET, DELETE           |resources/reservation.py|
+|ReservationCollection   |`/api/reservations`                     |Collection of reservations     |GET, POST             |resources/reservation.py                 |
 
 
 
