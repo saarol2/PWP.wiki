@@ -185,6 +185,8 @@ Oliver: Used AI (GPT-5.3-Codex) for debugging some Dockerfile problems that occu
 
 Minna: Used lots of AI trying to assemble deployment, but it's not with the project itself. 
 
+Janne: No AI used
+
 ---
 
 # Resources allocation
@@ -192,8 +194,10 @@ Minna: Used lots of AI trying to assemble deployment, but it's not with the proj
 |:------: |:----------:|:----------------:|
 |API Documentation and deployment|Oliver Saari|~10 h| 
 |Documentation*|Minna Väänänen| 8-12 h| 
-|||| 
+|Architecture diagram**|Janne Tuikka|~2 h| 
 |||| 
 
 *note: Minna: My skillset did not reach close where should and I did not get the API running correctly, so Oliver S. made most of the work in short time period.
+
+**note: The distribution of work in this part did not went as planned so Janne was left with little work.
 
