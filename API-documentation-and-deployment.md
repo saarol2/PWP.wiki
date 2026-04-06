@@ -68,7 +68,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+https://pwp.fly.dev/apidocs
 
 
 ---
@@ -190,10 +190,10 @@ Minna: Used lots of AI trying to assemble deployment, but it's not with the proj
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Documentation and deployment|Oliver Saari|~10 h| 
+|API Documentation and deployment|Oliver Saari|~10 h| 
 |Documentation*|Minna Väänänen| 8-12 h| 
 |||| 
 |||| 
 
-*note: My skillset did not reach close where should and I did not get the API running correctly, so Oliver S. made most of the work in short time period.
+*note: Minna: My skillset did not reach close where should and I did not get the API running correctly, so Oliver S. made most of the work in short time period.
 
