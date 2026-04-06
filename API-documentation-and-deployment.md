@@ -88,6 +88,10 @@ For all resources you must cover:
 <bloquote>
 You must provide an architecture diagram of the system ready for production deployment, including all the different components as well as their connections. 
 
+![alt](url
+<img width="1521" height="528" alt="PWP drawio" src="https://github.com/user-attachments/assets/b6356026-81bb-414b-9c68-d827a8945efe" />
+)
+
 
 </bloquote>
 
