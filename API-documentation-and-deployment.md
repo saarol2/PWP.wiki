@@ -179,6 +179,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 Oliver: Used AI (GPT-5.3-Codex) for debugging some Dockerfile problems that occurred while deploying the API to Fly.io
+
 ---
 
 # Resources allocation
