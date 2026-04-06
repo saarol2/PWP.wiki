@@ -183,12 +183,17 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 Oliver: Used AI (GPT-5.3-Codex) for debugging some Dockerfile problems that occurred while deploying the API to Fly.io
 
+Minna: Used lots of AI trying to assemble deployment, but it's not with the project itself. 
+
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation and deployment|Oliver Saari|~10 h| 
+|Documentation*|Minna Väänänen| 8-12 h| 
 |||| 
 |||| 
-|||| 
+
+*note: My skillset did not reach close where should and I did not get the API running correctly, so Oliver S. made most of the work in short time period.
+
