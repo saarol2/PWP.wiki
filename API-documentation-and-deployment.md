@@ -95,7 +95,10 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+:pencil2: 
+
+<img width="231" height="431" alt="User" src="https://github.com/user-attachments/assets/96391e56-0336-4982-a54a-43b3125aec9e" />
+
 
 ---
 
