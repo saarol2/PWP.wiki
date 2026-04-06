@@ -118,7 +118,18 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+:pencil2: 
+
+Components used: 
+
+Gunicorn (Green Unicorn), Python Web Server Gateway server that can be used to run Flask app.  
+Wraps HTTP requests by workers and can handle multiple requests at the same time. 
+Alternative would be using plain Flask server, where only one request would go throught.
+
+Database, SQLite database handled with SQLAlchemy.  
+Database is necessary for the project itself. Alterative would be different type of database. Db was validated in beginning of the project.
+
+
 
 ---
 
