@@ -122,6 +122,9 @@ List all components you are using and a description of the role and functionalit
 
 Components used: 
 
+NGINX, is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server [nginx.org].
+Receives HTTP requests from client, can be use to write out statistics.
+
 Gunicorn (Green Unicorn), Python Web Server Gateway server that can be used to run Flask app.  
 Wraps HTTP requests by workers and can handle multiple requests at the same time. 
 Alternative would be using plain Flask server, where only one request would go throught.
