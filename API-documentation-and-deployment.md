@@ -97,7 +97,6 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: 
 
-<img width="231" height="431" alt="User" src="https://github.com/user-attachments/assets/96391e56-0336-4982-a54a-43b3125aec9e" />
 
 <img width="1521" height="528" alt="PWP drawio" src="https://github.com/user-attachments/assets/b6356026-81bb-414b-9c68-d827a8945efe" />
 
