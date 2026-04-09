@@ -128,6 +128,8 @@ Fly.io is used to host the API in the cloud, and makes the application accessibl
 
 Fly Proxy is Fly.io's built-in edge proxy layer. It forwards incoming traffic to Gunicorn on port 8080 inside the app container. No separate Nginx or Apache is required in this deployment because Fly Proxy already provides the public web/reverse-proxy layer for the service.
 
+The development environment uses Flask to run the API locally. Dependencies are managed in pyproject.toml, and the application is tested with pytest.
+
 Gunicorn (Green Unicorn), Python Web Server Gateway server that can be used to run Flask app.    
 Wraps HTTP requests by workers and can handle multiple requests at the same time. 
 Alternative would be using plain Flask server, where only one request would go through.  
@@ -137,7 +139,6 @@ Database is necessary for the project itself. Alterative would be different type
 
 Docker, container for for the application and dependencies. 
 As alternative, in different solutions could be used Virtual Machines.
-
 
 ---
 
@@ -192,7 +193,7 @@ Janne: No AI used
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API Documentation and deployment|Oliver Saari|~10 h| 
+|API Documentation and deployment|Oliver Saari|~12 h| 
 |Documentation*|Minna Väänänen| 8-12 h| 
 |Architecture diagram, testing the API deployment **|Janne Tuikka|~4 h| 
 |||| 
