@@ -194,7 +194,7 @@ Janne: No AI used
 |:------: |:----------:|:----------------:|
 |API Documentation and deployment|Oliver Saari|~10 h| 
 |Documentation*|Minna Väänänen| 8-12 h| 
-|Architecture diagram**|Janne Tuikka|~2 h| 
+|Architecture diagram, testing the API deployment **|Janne Tuikka|~4 h| 
 |||| 
 
 *note: Minna: My skillset did not reach close where should and I did not get the API running correctly, so Oliver S. made most of the work in short time period.
