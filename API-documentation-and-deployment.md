@@ -124,13 +124,13 @@ List all components you are using and a description of the role and functionalit
 
 Components used: 
 
-(In fly.io deployment there are metrics solution on it's platform, uses Sentry for error tracking and Vector for logging).
-NGINX, is an HTTP web server, reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server [nginx.org].  
-Receives HTTP requests from client, can be use to write out statistics.
+Fly.io is used to host the API in the cloud, and makes the application accessible through a public URL. It uses HTTP(S) requests and routes them to application container. The platform provides built-in monitoring metrics, such as HTTP status codes, response times, memory usage, and CPU load accessible via fly logs command and the web dashboard. Alternative platforms could be Render or Azure App Service.
+
+Fly Proxy is Fly.io's built-in edge proxy layer. It forwards incoming traffic to Gunicorn on port 8080 inside the app container. No separate Nginx or Apache is required in this deployment because Fly Proxy already provides the public web/reverse-proxy layer for the service.
 
 Gunicorn (Green Unicorn), Python Web Server Gateway server that can be used to run Flask app.    
 Wraps HTTP requests by workers and can handle multiple requests at the same time. 
-Alternative would be using plain Flask server, where only one request would go throught.  
+Alternative would be using plain Flask server, where only one request would go through.  
 
 Database, SQLite database handled with SQLAlchemy.  
 Database is necessary for the project itself. Alterative would be different type of database. Db was validated in beginning of the project.  
