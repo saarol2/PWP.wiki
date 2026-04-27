@@ -250,10 +250,11 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 # Use of AI
 
-Janne Tuikka: Used AI to help solve errors while programming. Used ChatGPT free model. Examples of usage: "What causes this error, and how to fix it? ERROR MESSAGE pasted. Also used AI to research good ways to implement/deploy auxiliary services. Example: "Give me some options for running this service once a day"
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
+Janne Tuikka: Used AI to help solve errors while programming. Used ChatGPT free model. Examples of usage: "What causes this error, and how to fix it? ERROR MESSAGE pasted. Also used AI to research good ways to implement/deploy auxiliary services. Example: "Give me some options for running this service once a day"
 
 ---
 
