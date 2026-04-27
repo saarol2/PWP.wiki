@@ -111,6 +111,13 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+<img width="850" height="674" alt="logoutpanel" src="https://github.com/user-attachments/assets/78663e76-c857-47ed-b7d0-a2b5a4760048" />
+
+<img width="850" height="674" alt="Swimapilayout" src="https://github.com/user-attachments/assets/f54e3335-165f-46db-87fb-cf6d892b40a6" />
+
+
+
+
 ---
 
 ### Screen workflow
