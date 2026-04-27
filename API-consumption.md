@@ -59,7 +59,15 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client application is a reservation service for customers. The primary goal is to provide an intuitive and easy-to-use way for making reservations for specific swimming baths resource. It offers a graphical interface for inspecting resources, timeslots, and making/cancelling reservations. The application uses FullCalendar library to display the schedule in a clear calendar view.
+
+REST API resources that are used in the client:
+
+1. POST /api/users: Create a user in order to make a reservation
+2. GET /api/resources: Fetch resources
+3. GET /api/timeslots: Fetch timeslots
+4. POST /api/reservations: Make a reservation
+5. DELETE /api/reservations: Delete a reservation
 
 ---
 
@@ -80,7 +88,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+<img width="687" height="577" alt="image" src="https://github.com/user-attachments/assets/85fe1562-839f-472d-a8cc-cdd0f4e99960" />
 
 ---
 
