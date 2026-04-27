@@ -255,13 +255,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 Janne Tuikka: Used AI to help solve errors while programming. Used ChatGPT free model. Examples of usage: "What causes this error, and how to fix it? ERROR MESSAGE pasted. Also used AI to research good ways to implement/deploy auxiliary services. Example: "Give me some options for running this service once a day"
-
+Oliver Saari: No AI used
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing wiki chapters of auxiliary service and half of the client chapters. Also assisted Minna with the client implementation|Oliver Saari|~5 h| 
 |Auxiliary service and README|Janne Tuikka|~8h| 
 |||| 
 |||| 
