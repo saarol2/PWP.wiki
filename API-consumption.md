@@ -178,7 +178,9 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+The auxiliary service is an autonomous timeslot and reservation maintenance service. It has two main objectives: deletion of old timeslots and reservations (older than 7 days compared to present date), and generating new timeslots for customers to reserve (7 days ahead).
+
+The auxiliary service communicates via SwimAPI's REST-interface. It calls the API endpoints to manage the timeslots. The Service is executed automatically, using GitHub Actions workflow. This workflow is executed every day at 17:00 UTC.
 
 ---
 
@@ -198,7 +200,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+<img width="573" height="650" alt="aux" src="https://github.com/user-attachments/assets/4c5db482-4605-48ee-95c2-9805f733094c" />
+
 
 ---
 ## Auxiliary service implementation
