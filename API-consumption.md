@@ -137,6 +137,9 @@ Draw the screen workflow of your client (show the possible screens that you can 
 ---
 
 :pencil2: *Add your diagrams here*
+<img width="371" height="812" alt="clientkaavia" src="https://github.com/user-attachments/assets/a7b473c8-ac5c-4a49-81cf-65458cb39fdc" />
+
+
 
 ## Client implementation
 
@@ -264,10 +267,12 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
 
 Janne Tuikka: Used AI to help solve errors while programming. Used ChatGPT free model. Examples of usage: "What causes this error, and how to fix it? ERROR MESSAGE pasted. Also used AI to research good ways to implement/deploy auxiliary services. Example: "Give me some options for running this service once a day"
-Oliver Saari: No AI used
+Oliver Saari: No AI used  
+Minna Väänänen, AI used with FETCH-functions, figuring out CORS-problem and how to bypass it, how to make css more stable after having massive problems, how to make timeslots change colours based on reservating and how to click only timeslots, AI gave a lot of hints how to make the .js code more efficient and sturdy and if I understood it, I changed the pattern. Tried to keep is simple as possible.
+
 ---
 
 # Resources allocation
@@ -275,6 +280,6 @@ Oliver Saari: No AI used
 |:------: |:----------:|:----------------:|
 |Writing wiki chapters of auxiliary service and half of the client chapters. Also assisted Minna with the client implementation|Oliver Saari|~5 h| 
 |Auxiliary service and README|Janne Tuikka|~8h| 
-|||| 
+|Client impl, screen workflow, gui layout |Minna Väänänen|~20h| 
 |||| 
 |||| 
