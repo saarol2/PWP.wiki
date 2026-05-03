@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Janne Tuikka
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+In my opinion, the base implementation of the API is good. The first improvement that comes to my mind is adding caching to timeslots as well, because timeslots do not change often. 
 
 ---
 
