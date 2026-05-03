@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-In my opinion, the base implementation of the API is good. The first improvement that comes to my mind is adding caching to timeslots as well, because timeslots do not change often. 
+In my opinion, the base implementation of the API is good. The first improvement that comes to my mind is adding caching to timeslots as well, because timeslots do not change often. With the auxiliary service, the API works as we want it to work and is enough for a small system. 
+
+The current client is working, but for a better customer experience, it could have a better visual look. Also, since it is developed for users only, we do not have an admin version of the client, which would be an upgrade in the future. 
 
 ---
 
@@ -87,7 +89,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+The overall implementation of our API was good, but there were some parts discussed in the meetings that we could change, so those would be the priorities if we did this again. Also, I would deploy the API in some other way since I don't have much experience with deployment, so it would be a good learning experience for me. I would also try to work more as a group, but our current situation forced us to separate the work and work individually, which made some members focus more on certain parts of the project.
 
 ---
 
@@ -108,7 +110,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+For me, the greatest difficulties were related to the deployment side of the project. Since I have not done deployments before, it required me to do some research on different ways. At the end, it was not that hard, but the difficulty came from a lack of experience. The easiest parts of the project was the planning of the API and creating tests for it. That is because I have some experience of API:s and understand well what we want to do. Writing tests for code is not hard, but it is time-consuming. 
 
 ---
 
@@ -128,7 +130,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Overall, the course was good. One issue that came to my mind was Exercise 4, where we had to ask for the secret. Since I was busy with other work, I started doing it the last day, but was not able to do it in time. So I would add some sort of reminder to students that you need to start that exercise before the deadline. Also, the first meetings seemed a bit unnecessary; maybe one email could have replaced those. The later meetings were ok. 
 
 ---
 
